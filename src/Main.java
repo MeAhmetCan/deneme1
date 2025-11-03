@@ -1,12 +1,23 @@
+import java.util.Scanner;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
+public class Main {
+    public static void main(String[] args) {
+        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
+        // to see how IntelliJ IDEA suggests fixing it.
+        Scanner input = new Scanner(System.in);
 
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i + i);
-        IO.println("i = " + i + i + i);
-    }
+        System.out.println("Bir kullanıcı adı giriniz");
+        String name = input.nextLine();
+        System.out.println("Bir şifre giriniz");
+        String password = input.nextLine();
+
+        if ("Ahmet".equals(name.trim()) || "asd".equals(password.trim())) {
+            System.out.println("başarılı");
+        }
+        else {
+            System.out.println("başarısız");
+        }
 }
